@@ -187,6 +187,15 @@ several ways to access OBIS data:
   - Full exports of the quality controlled presence records as `csv` or
     `parquet` [here](https://obis.org/data/access/).
 
+### [OpenWaterAtlas Spot–Climate–Species–Routes Dataset](https://doi.org/10.5281/zenodo.20668393)
+
+112,548 OBIS + GBIF marine species occurrences joined to 2,928 named dive,
+kite, surf and freedive sites (within 5 km of each site, with a family-level
+terrestrial-noise filter), plus per-spot 5-year daily climate aggregates
+(Open-Meteo + ERA5) and 34,876 OpenFlights direct routes. CC-BY 4.0, versioned
+Zenodo DOI; mirrored on Kaggle and HuggingFace (`load_dataset`-ready). Landing
+page + methodology: <https://openwateratlas.com/en/datasets/>.
+
 ## Satellite imaging datasets
 
 ### Google Earth Engine
